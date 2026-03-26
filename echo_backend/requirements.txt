@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+sqlalchemy
+alembic
+pydantic
+pydantic-settings
+httpx
+psycopg2-binary
+asyncpg
+python-multipart

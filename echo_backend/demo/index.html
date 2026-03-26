@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echo Demo Console</title>
+  <link rel="stylesheet" href="/demo/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <h1>Echo Live Demo</h1>
+      <p>Record a live audio note, get AI response audio, and review journal history.</p>
+    </section>
+
+    <section class="controls card">
+      <label for="userId">User ID</label>
+      <input id="userId" type="number" min="1" value="1">
+
+      <div class="row">
+        <button id="startBtn" class="primary">Start Recording</button>
+        <button id="stopBtn" disabled>Stop & Process</button>
+        <button id="refreshBtn">Refresh Entries</button>
+      </div>
+
+      <p id="status" class="status">Idle</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Latest Result</h2>
+        <div id="latestResult" class="result">No result yet.</div>
+        <audio id="outputAudio" controls></audio>
+      </article>
+
+      <article class="card">
+        <h2>Daily Journal Records</h2>
+        <div id="entriesList" class="entries"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="/demo/app.js"></script>
+</body>
+</html>
